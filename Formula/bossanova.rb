@@ -1,7 +1,7 @@
 class Bossanova < Formula
   desc "AI-powered pair programming workflow manager"
   homepage "https://github.com/bossanova-dev/bossanova"
-  version "1.236.0"
+  version "1.237.0"
   license "MIT"
 
   depends_on "tmux" => :recommended
@@ -9,184 +9,214 @@ class Bossanova < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/boss-darwin-arm64"
-      sha256 "1fb9b43067cbc1569d480be350f2ea99c4528217ace6d110443b92be1a70b2a5"
+      url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/boss-darwin-arm64"
+      sha256 "be1bdc79cce9cd6a8299d6231943cb388232ce5ed0ab8d02976e2182b379f2f5"
 
       resource "bossd" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-darwin-arm64"
-        sha256 "0881465cbed73b4d9453e4bda271b6c9b388f5ab83b1e3defce8c195a0c2a21b"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-darwin-arm64"
+        sha256 "307a5b1642112adecc3843fc3d6eb3b6a23791e34a5ffd51100eec44fce55cff"
       end
 
       resource "boss-mcp" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/boss-mcp-darwin-arm64"
-        sha256 "743042074bf0aeb7c3369d5cfa80b320020705aa7987a5eb9825a46760e5fa53"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/boss-mcp-darwin-arm64"
+        sha256 "93273637f968ae5f85bb171a2ca54c7242b9b111fa9ae24309492e5c6a9dba8e"
       end
 
       resource "bossd-plugin-dependabot" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-dependabot-darwin-arm64"
-        sha256 "e09ce44aaa53ce0d56032997de2108059a089b8e84afc8f59f7378281e7a5ccf"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-dependabot-darwin-arm64"
+        sha256 "68e691e83336b84f987092458175faa994724194180af0b635b39155f30cb7b2"
       end
 
       resource "bossd-plugin-repair" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-repair-darwin-arm64"
-        sha256 "8069a48ae0309d824e95392ab36bf6af900291d4c74ce3000c174dbd39cba705"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-repair-darwin-arm64"
+        sha256 "46a68762632e7ba6283c0b6c516c3d70fe5b4f87ac109662ec2adf728939f992"
       end
 
       resource "bossd-plugin-claude" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-claude-darwin-arm64"
-        sha256 "55d819d9fc610593b01bc3d65bc587a9898dd31b8eae21e2a9a17f21b84193ba"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-claude-darwin-arm64"
+        sha256 "c900683711c484832a16c7f00c2fec8e2e44ab32e3364dfc2a72bf33dd8a4642"
       end
 
       resource "bossd-plugin-codex" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-codex-darwin-arm64"
-        sha256 "c855c7e0279276e584dc8eef4e6f9616abe0aece2ae781fd00c967ed956f7e7f"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-codex-darwin-arm64"
+        sha256 "e92f608a20f9573eeff888929b655e9c588b3498f4826e0d6ee4d29941c1ecce"
       end
 
       resource "bossd-plugin-linear" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-linear-darwin-arm64"
-        sha256 "00f6a61c0dbfe49ee1e4017001440b8929ee0a909935fc2383991387be41ffda"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-linear-darwin-arm64"
+        sha256 "7d264f5623db23cacacaba9585d4083d5655ae593086542aa57a3326c6ca8cc2"
       end
 
       resource "bossd-plugin-opencode" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-opencode-darwin-arm64"
-        sha256 "bff1d0bfd7328446657593eaa8adf55193be61ded5bb25a6f5c03530a82a0719"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-opencode-darwin-arm64"
+        sha256 "4ff3e2194ac56ec87d6bb13bea330623409ea14fc14ab90f5d6b3fa73bdf213b"
       end
 
       resource "bossd-plugin-antigravity" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-antigravity-darwin-arm64"
-        sha256 "752c4481d53c0d9a0e02d603ff5fefa6f85339c9bf99d1e9caf99bf22b80316a"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-antigravity-darwin-arm64"
+        sha256 "c95b81679be2a97dc9e023638712d9f58c48592facbe25a72ededf41dd4b7d82"
+      end
+
+      resource "bossd-plugin-grok" do
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-grok-darwin-arm64"
+        sha256 "ad83d4b75b7d0dbcb2116e6a61722e26f594b01341f3a31fbb8cc311bd1aee20"
+      end
+
+      resource "bossd-plugin-acp" do
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-acp-darwin-arm64"
+        sha256 "c096c8632188715f5612f1f7b5de0f3ba5c531910ce285850ea7bdb05f21f356"
       end
 
       resource "bossd-plugin-sentry" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-sentry-darwin-arm64"
-        sha256 "67566be19cb255a37bdee58d192215a384cdfe8640acd6256bd513f0136bc8bd"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-sentry-darwin-arm64"
+        sha256 "fae6f0c51ddc95c60e4aacd1ce9334e9dce0a68b7685d48106ce354c1e3410c4"
       end
 
       resource "plugins-sum" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/plugins.sum-darwin-arm64"
-        sha256 "a3c8666e34fb484e99af58a7a15b8242530854a714d2e5cca67b0527f2527078"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/plugins.sum-darwin-arm64"
+        sha256 "ac38b1c5a5873d187396d2564d8df8094e0d6c981eac3e8bcd5ae67959364101"
       end
     end
 
     on_intel do
-      url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/boss-darwin-amd64"
-      sha256 "80305ea48498d19be22f9295b0680ff57ed3d8275e0f8ac4e0980fa9bc6fb8a5"
+      url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/boss-darwin-amd64"
+      sha256 "d8294e0525bc3006dc7715d14e813b5bfa5c4b230df7300cf8c1b5cb4d6352c4"
 
       resource "bossd" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-darwin-amd64"
-        sha256 "b64f6878afc6e1ed2263036b77159154fc8fa2e2a21613be4032c3533f2c932d"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-darwin-amd64"
+        sha256 "c8cc6ee481714fd2d379e0aac779f719a6642bf77771bdbdb896892b2041d96b"
       end
 
       resource "boss-mcp" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/boss-mcp-darwin-amd64"
-        sha256 "dd9616b403cbe50978e757e99479f3f62b923e81612a48d2efde777eab72571b"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/boss-mcp-darwin-amd64"
+        sha256 "76505592162052556fd4a2bac6be57b97157eea878d2f1b5b854277666d4657b"
       end
 
       resource "bossd-plugin-dependabot" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-dependabot-darwin-amd64"
-        sha256 "bd1c43eca716939168942cf71535343d486698dd1e2d0a8d14ecab46bafecbe5"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-dependabot-darwin-amd64"
+        sha256 "d65253f46ec4747acaba0a7e2edc57b2df21c1c65d1e25c0ae95a16043ebcb60"
       end
 
       resource "bossd-plugin-repair" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-repair-darwin-amd64"
-        sha256 "8d7882a00323bf24ba58e2a9d5e1d00eb49bb6b3bfc087765f8b8f9c2ee99684"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-repair-darwin-amd64"
+        sha256 "f6085878caee7e63a0618f1d262c7bb8eb1b2ff3cfaae0c40337c0c220d8004d"
       end
 
       resource "bossd-plugin-claude" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-claude-darwin-amd64"
-        sha256 "4f5cdb9e3182f59d5176ad8490079a37a950740dae4b338a2489ea1d346cf21e"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-claude-darwin-amd64"
+        sha256 "f2d09bc194d49546fc40f89414c620f030bf812d9e1a61465ca918333b2899d5"
       end
 
       resource "bossd-plugin-codex" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-codex-darwin-amd64"
-        sha256 "2689116d25ad078f1cf7fa3c4e89895a6c83520a1701c160ba739f6abcb3bc33"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-codex-darwin-amd64"
+        sha256 "473ce40d1883da94048b8859dcd461d55f8ee2dca90e10e02e1ada81b3b7a9d9"
       end
 
       resource "bossd-plugin-linear" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-linear-darwin-amd64"
-        sha256 "c6c716b8681323e9ea2c62c97bb5e0f516c4410bf155d01f605bd916bbbf58f8"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-linear-darwin-amd64"
+        sha256 "ada20d27160c886ee6600f0f226bee2b4101dc0ecffc1bfdcce9f24154613935"
       end
 
       resource "bossd-plugin-opencode" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-opencode-darwin-amd64"
-        sha256 "1e1b52481d2b250270a875dcb3c99cae89dc5417e16ca91c3c9ef5ced2ca8e38"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-opencode-darwin-amd64"
+        sha256 "9e4057289b0b5479e8309bbb3f3f3c29e3353594cb1249f35565849ee889bcb1"
       end
 
       resource "bossd-plugin-antigravity" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-antigravity-darwin-amd64"
-        sha256 "367f21c760a5862dfe3eec3f2b294e43b546ec61aa6a72f04e46ac2af138089a"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-antigravity-darwin-amd64"
+        sha256 "440473abd7d3be77495eb099f90ede4b3a61c2ee6fd90feab1e1f8dc228c79cc"
+      end
+
+      resource "bossd-plugin-grok" do
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-grok-darwin-amd64"
+        sha256 "0c943dfc76a95f3407d64b08c6b4c9ff430343fe420f6c68ab2af86f1b2b6c96"
+      end
+
+      resource "bossd-plugin-acp" do
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-acp-darwin-amd64"
+        sha256 "eedb2cdc033a0b7f779dafb3845b039611e7168d1f0d3bc386d9be3a7077959c"
       end
 
       resource "bossd-plugin-sentry" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-sentry-darwin-amd64"
-        sha256 "998fcc648a7bcc2449576b69db647eb63e32d6082f08162ef8c89ea966938975"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-sentry-darwin-amd64"
+        sha256 "2b3a5afa63471718e47b6371f069e24243f87dd23c9912554ef81fe88269b572"
       end
 
       resource "plugins-sum" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/plugins.sum-darwin-amd64"
-        sha256 "747c76d315c0d382c2663d0f878d4aceda93dde112e0a884a2cf013ecb02495d"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/plugins.sum-darwin-amd64"
+        sha256 "ab554c211ab6e0d93c1419b44df105e81591df40aea583a3132a83dda91128a4"
       end
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/boss-linux-amd64"
-      sha256 "25ad673e74740f7d4a9399198af7eba7404b0919322bf1e722e16caf88a4a102"
+      url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/boss-linux-amd64"
+      sha256 "3d2ac8e62eae8aa39ab188acc0c81eacfa04bd2f5784ffcb813a123ea7f7e454"
 
       resource "bossd" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-linux-amd64"
-        sha256 "c9181c5cb2fd1895caa21f01f7ed25c2d056c0f66bec66ed843d03c299e16b25"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-linux-amd64"
+        sha256 "2227a4a63842b1525e9f88c4c836aacc4de751568fcf3e8411e78a2c6ea4de67"
       end
 
       resource "boss-mcp" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/boss-mcp-linux-amd64"
-        sha256 "a5c1465efed4d8558153cb73a83339747f10af3eac51be307890344101629c6d"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/boss-mcp-linux-amd64"
+        sha256 "719e5c84118426c16b4be381ed1e80bf8973504c266d4099fc43bf50f18697ea"
       end
 
       resource "bossd-plugin-dependabot" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-dependabot-linux-amd64"
-        sha256 "8b9c5eaa0cbd9693efa2f6557f97e99bedfc6e5638667bcc13a997b103317dad"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-dependabot-linux-amd64"
+        sha256 "0514e38ab124efc43b678abfb52729cd1faee5d13b9715c01061a4a3a39b7847"
       end
 
       resource "bossd-plugin-repair" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-repair-linux-amd64"
-        sha256 "9db75d4ce01e6f877b5867162fc9e1ede2a387b2eee5f72ce0aa68dc30870f22"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-repair-linux-amd64"
+        sha256 "18d39a56eaafc0f600035e1bc69fcba4aa40fede31b95cab53c4fd61b0807520"
       end
 
       resource "bossd-plugin-claude" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-claude-linux-amd64"
-        sha256 "5b06290b717613008566b17f0c21275c75018155983914b70d2a6b31b02d3f58"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-claude-linux-amd64"
+        sha256 "e1ec945b255d0442e67fbb49b67e8b9bd230026706c6f75cb7fce41feecab73e"
       end
 
       resource "bossd-plugin-codex" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-codex-linux-amd64"
-        sha256 "3955e68672e586f97eb6c797375a92c24206a491c0ec070a7827fa1d0d535761"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-codex-linux-amd64"
+        sha256 "f303856d3c3dbf6e77039dece47fc1c36ced500df741cfab68ba2384744f135e"
       end
 
       resource "bossd-plugin-linear" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-linear-linux-amd64"
-        sha256 "0c6201900df5e19330a1c0b978ccca64602329d9649e7b448b8c73c04d3edc09"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-linear-linux-amd64"
+        sha256 "2c2ec6fb48f0f0e4fdc2b4d380a3fc18bbe3ff5bc5a1233649919bbebdd6ea0c"
       end
 
       resource "bossd-plugin-opencode" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-opencode-linux-amd64"
-        sha256 "a4cea4ae5c2e9a51a20cffc197e3d0249566763d3689a4798794d38a487e4dfc"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-opencode-linux-amd64"
+        sha256 "3e566da56a5013cdd446592604b2820e29431244ca57e6a3bb8852c1d0237cf7"
       end
 
       resource "bossd-plugin-antigravity" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-antigravity-linux-amd64"
-        sha256 "2344093a793171cd792d77ee83457d62d393013e04844dc5ff8ed592b1bde103"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-antigravity-linux-amd64"
+        sha256 "753b8c78a7f7b7be2fa9cf6096e6bfbe5e6392c8adead3e75f6660c8a2da9b33"
+      end
+
+      resource "bossd-plugin-grok" do
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-grok-linux-amd64"
+        sha256 "5e503d919eab9728d5ff98cb7892a7beb6e5edbac5434d4fd13e4ca399fee211"
+      end
+
+      resource "bossd-plugin-acp" do
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-acp-linux-amd64"
+        sha256 "fa76a903dd4c8fd84a527a66156cd0c6596b651abaad9105b46657ea46e7d3ea"
       end
 
       resource "bossd-plugin-sentry" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/bossd-plugin-sentry-linux-amd64"
-        sha256 "c0f43a7788233a14f3ab6cbbb254110d40cc07b327a17ecd02fbb2f1664b635a"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/bossd-plugin-sentry-linux-amd64"
+        sha256 "274d0f970d0e13b9e1f3e803cda7559963c3a912f252278bfaed73f99c2db1d8"
       end
 
       resource "plugins-sum" do
-        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.236.0/plugins.sum-linux-amd64"
-        sha256 "d9491afc1c48b42d58b5d96f862d96121651c9b800aa77075a233cd4a7abf5e3"
+        url "https://github.com/bossanova-dev/bossanova/releases/download/v1.237.0/plugins.sum-linux-amd64"
+        sha256 "148c5675a19ec47bf0cdbbf0c19cdb36293f060bd5db451c59a4574944e2f2db"
       end
     end
   end
@@ -200,7 +230,7 @@ class Bossanova < Formula
       bin.install Dir["boss-mcp*"].first => "boss-mcp"
     end
     (libexec/"plugins").mkpath
-    %w[bossd-plugin-dependabot bossd-plugin-repair bossd-plugin-claude bossd-plugin-codex bossd-plugin-linear bossd-plugin-opencode bossd-plugin-antigravity bossd-plugin-sentry].each do |p|
+    %w[bossd-plugin-dependabot bossd-plugin-repair bossd-plugin-claude bossd-plugin-codex bossd-plugin-linear bossd-plugin-opencode bossd-plugin-antigravity bossd-plugin-grok bossd-plugin-acp bossd-plugin-sentry].each do |p|
       resource(p).stage do
         (libexec/"plugins").install Dir["#{p}*"].first => p
         chmod 0755, libexec/"plugins"/p
